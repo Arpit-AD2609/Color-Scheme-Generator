@@ -5,6 +5,10 @@ An interactive web application that generates color palettes based on a selected
 
 Built with vanilla JavaScript, HTML, and CSS, the application allows users to explore color combinations and instantly copy HEX codes to their clipboard.
 
+## Live Demo
+
+[Try the Color Scheme Generator](https://arpit-ad2609.github.io/Color-Scheme-Generator/)
+
 ## Features
 
 - Interactive color picker
@@ -110,6 +114,7 @@ An internet connection is required to retrieve color schemes from the API.
 - Save favorite color palettes
 - Export palettes as CSS variables
 - API error handling and loading indicators
+
 
 ## Author
 
