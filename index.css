@@ -1,0 +1,125 @@
+
+/* Remove default spacing */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center the application on the page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1c1c1c;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main application container */
+.container {
+    width: 550px;
+    max-width: 95%;
+    background-color: white;
+}
+
+/* Top section containing the controls */
+.controls {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 15px;
+}
+
+/* Color picker */
+#seed-color {
+    width: 60px;
+    height: 42px;
+    padding: 3px;
+    border: 1px solid #d1d5db;
+    cursor: pointer;
+}
+
+/* Color scheme dropdown */
+#color-mode {
+    flex: 1;
+    min-width: 0;
+    height: 42px;
+    padding: 8px 12px;
+    background-color: white;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #111827;
+    cursor: pointer;
+}
+
+/* Generate color scheme button */
+#generate-btn {
+    height: 42px;
+    padding: 10px 13px;
+    background-color: white;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+#generate-btn:hover {
+    background-color: #f3f4f6;
+}
+
+/* Arrange all five colors horizontally */
+#color-palette {
+    display: flex;
+}
+
+/* Each column takes equal space */
+.color-column {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Large section displaying the color */
+.color-box {
+    height: 420px;
+}
+
+/* Default background colors */
+#color-1 {
+    background-color: #F55A5A;
+}
+
+#color-2 {
+    background-color: #28283A;
+}
+
+#color-3 {
+    background-color: #FBF3AB;
+}
+
+#color-4 {
+    background-color: #AAD1B6;
+}
+
+#color-5 {
+    background-color: #A626D3;
+}
+
+/* Clickable hex code below each color */
+.hex-codes {
+    min-height: 45px;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 500;
+    color: #2b283a;
+    cursor: pointer;
+    background-color: white;
+}
+
+/* Hex code hover effect */
+.hex-codes:hover {
+    background-color: #e5e7eb;
+}

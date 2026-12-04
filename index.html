@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Scheme Generator</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+
+        <main class="container">
+            <header class="controls">
+                    <input type="color" id="seed-color" value="#FFFFFF">
+                    <select id="color-mode">
+                                <option value="monochrome">Monochrome</option>
+                                <option value="monochrome-dark">Monochrome-dark</option>
+                                <option value="monochrome-light">Monochrome-light</option>
+                                <option value="analogic">Analogic</option>
+                                <option value="complement">Complement</option>
+                                <option value="analogic-complement">Analogic-complement</option>
+                                <option value="triad">Triad</option>
+                                <option value="quad">Quad</option>
+                    </select>
+
+                    <button id="generate-btn" type="submit">Get Color Scheme</button>
+            </header>
+
+               <section id="color-palette">
+                    <div class="color-column">
+                            <div class="color-box" id="color-1"></div>
+                    <div class="hex-codes" id="colhex-1"></div>
+                    </div>
+            
+                    <div class="color-column">
+                            <div class="color-box" id="color-2"></div>
+                            <div class="hex-codes" id="colhex-2"></div>
+                    </div>
+                    
+                    <div class="color-column">
+                            <div class="color-box" id="color-3"></div>
+                            <div class="hex-codes" id="colhex-3"></div>
+                    </div>
+            
+                    <div class="color-column">
+                            <div class="color-box" id="color-4"></div>
+                    <div class="hex-codes" id="colhex-4"></div>
+                    </div>
+            
+                    <div class="color-column">
+                            <div class="color-box" id="color-5"></div>
+                            <div class="hex-codes" id="colhex-5"></div>
+                    </div>
+            </section>
+        </main>
+    <script type="module" src="index.js"></script>
+</body>
+</html>
